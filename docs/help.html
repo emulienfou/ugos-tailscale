@@ -30,7 +30,7 @@
       <tr><td>Tailscale auth key</td><td>The key from step 1. Required.</td></tr>
       <tr><td>Device name (optional)</td><td>The NAS's name in your tailnet, for example <code>ugreen-nas</code>. Empty: the NAS's own name.</td></tr>
       <tr><td>Subnet routes (optional)</td><td>Local networks to reach through the NAS, for example <code>192.168.1.0/24</code>. See <a href="#subnet">Subnet routes</a>.</td></tr>
-      <tr><td>Extra tailscale up options (optional)</td><td>Advanced options, separated by spaces, for example <code>--advertise-tags=tag:nas</code>. Tailscale's DNS settings are always off on the NAS (<code>--accept-dns=false</code>), so the NAS keeps its own DNS.</td></tr>
+      <tr><td>Extra tailscale up options (optional)</td><td>Advanced options, separated by spaces, for example <code>--advertise-tags=tag:nas</code>. Tailscale's DNS settings are always off on the NAS (<code>TS_ACCEPT_DNS=false</code>), so the NAS keeps its own DNS.</td></tr>
     </table>
   </li>
   <li>Start the app. After a few seconds the NAS appears in the <strong>Machines</strong> list of the Tailscale admin console.</li>

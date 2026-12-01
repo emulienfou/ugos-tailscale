@@ -13,7 +13,7 @@ One container, the same setup as UGREEN's guide [How to Access Your UGREEN NAS R
 - the official, unmodified `tailscale/tailscale` image, pinned to a release tag (never `latest`)
 - host network, `/dev/net/tun`, `NET_ADMIN` and `NET_RAW`, so every NAS service (UGOS on 9999/9443, SMB, other apps) answers on the NAS's Tailscale address
 - configured entirely from the App Center settings; there is no web UI
-- `--accept-dns=false`, so the NAS keeps its own DNS
+- `TS_ACCEPT_DNS=false`, so the NAS keeps its own DNS
 - `TS_AUTH_ONCE=true`: the auth key is only used when the NAS isn't signed in yet
 - `--no-logs-no-support`: no log uploads to Tailscale Inc.
 
@@ -24,7 +24,7 @@ One container, the same setup as UGREEN's guide [How to Access Your UGREEN NAS R
 | Tailscale auth key | `TS_AUTHKEY` | Required. From the admin console, **Settings › Keys** (`tskey-auth-…`) |
 | Device name | `TS_HOSTNAME` | Optional, for example `ugreen-nas` |
 | Subnet routes | `TS_ROUTES` | Optional, for example `192.168.1.0/24`. Approve them in the admin console |
-| Extra tailscale up options | `TS_EXTRA_ARGS` | Optional, appended after `--accept-dns=false` |
+| Extra tailscale up options | `TS_EXTRA_ARGS` | Optional, extra `tailscale up` options |
 
 Change them in App Center, then restart the app.
 
