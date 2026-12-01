@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Tailscale for UGOS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Overview</a><a href="help.html">Help</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="license.html">License Agreement &amp; Terms</a><a href="https://github.com/emulienfou/ugos-tailscale">Source code</a></nav>
+<h1>Privacy Policy</h1>
+<p class="meta">Tailscale for UGOS (app ID <code>me.davidsanchez.tailscale</code>)<br>
+Developer: David Sanchez · Effective date: 30 November 2026</p>
+
+<p>Tailscale for UGOS is an unofficial package of the official open-source <a href="https://github.com/tailscale/tailscale">Tailscale</a> container for UGREEN NAS devices running UGOS Pro. It is not affiliated with or endorsed by Tailscale Inc. This policy explains what data the app handles.</p>
+<p>In short: <strong>the developer collects no personal information</strong>, and the app never sends data to the developer. To connect your NAS to your Tailscale network, the app exchanges data with <strong>Tailscale Inc.</strong>, a third party, as described in section 3. That is how Tailscale works, and it only happens with the auth key you enter.</p>
+
+<h2>1. Data stored on your NAS</h2>
+<table>
+  <tr><th>Data</th><th>Where</th><th>Why</th></tr>
+  <tr><td>Tailscale auth key, and the optional device name, subnet routes and extra options you enter</td><td>The app's settings in UGOS</td><td>To add the NAS to your tailnet with the options you chose</td></tr>
+  <tr><td>The NAS's Tailscale keys (machine and node keys), its settings and the list of your tailnet's devices</td><td>The app's <code>state</code> folder on the NAS</td><td>To stay signed in to Tailscale across restarts</td></tr>
+</table>
+<p>Uninstalling the app deletes its <code>state</code> folder. The app does not read, scan or upload any of your files.</p>
+
+<h2>2. Data the developer receives</h2>
+<p>None. The app has no analytics, no telemetry, no advertising and no developer-run servers. Tailscale's own log uploads (to <code>log.tailscale.com</code>) are turned off with <code>--no-logs-no-support</code>.</p>
+
+<h2>3. Data shared with Tailscale Inc.</h2>
+<p>Tailscale is a service run by Tailscale Inc. When the app signs the NAS in with your auth key, and while it stays connected, the NAS's Tailscale software sends Tailscale's <strong>coordination server</strong> (<code>controlplane.tailscale.com</code>) what it needs to connect your devices:</p>
+<ul>
+  <li>the auth key you entered, which links the NAS to your Tailscale account;</li>
+  <li>the NAS's public keys (the private keys never leave the NAS);</li>
+  <li>the NAS's device name, operating system and Tailscale version;</li>
+  <li>the NAS's network addresses (local and public IP addresses and ports) and basic network conditions, used to set up direct connections between your devices;</li>
+  <li>the subnet routes and options you choose to advertise, and when the NAS is online.</li>
+</ul>
+<p>Tailscale also runs <strong>DERP relay servers</strong>. When two of your devices can't connect directly, their traffic passes through a relay, end-to-end encrypted with WireGuard; the relay can't read it. The traffic between your devices and the NAS is never sent to the developer.</p>
+<p>Tailscale Inc. handles this data under its own <a href="https://tailscale.com/privacy-policy">Privacy Policy</a> and <a href="https://tailscale.com/terms">Terms of Service</a>, which you accept when you create a Tailscale account. Tailscale Inc. is based in the United States and Canada and may process this data outside your country. The developer has no access to your Tailscale account or its data.</p>
+
+<h2>4. Permissions</h2>
+<p>The container uses the NAS's network (host network), the <code>/dev/net/tun</code> device and the <code>NET_ADMIN</code> and <code>NET_RAW</code> capabilities, so that Tailscale can create its network interface on the NAS. These are used only for that. The app opens no ports of its own on your local network and has no web interface.</p>
+<p>Devices in your tailnet can reach the NAS's services (for example UGOS and SMB) at its Tailscale address, and the networks you list in <em>Subnet routes</em>. You control which devices are in your tailnet, and what they can reach, in the Tailscale admin console. They still need your NAS account to sign in to UGOS.</p>
+
+<h2>5. Sharing and selling data</h2>
+<p>The developer does not collect, share or sell any personal information.</p>
+
+<h2>6. Children</h2>
+<p>The app is not directed at children. The developer collects no personal information from anyone.</p>
+
+<h2>7. Changes to this policy</h2>
+<p>This policy is updated together with the app when the data it handles changes. The effective date above shows the latest version, and past versions are kept in the <a href="https://github.com/emulienfou/ugos-tailscale/commits/main/docs/privacy.html">project history</a>.</p>
+
+<h2>8. Contact</h2>
+<p>Questions about this policy or the app: open an issue at <a href="https://github.com/emulienfou/ugos-tailscale/issues">github.com/emulienfou/ugos-tailscale/issues</a>. For your Tailscale account and the data Tailscale Inc. holds, contact Tailscale through <a href="https://tailscale.com/contact/support">tailscale.com</a>.</p>
+</main>
+</body>
+</html>

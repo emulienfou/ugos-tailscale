@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – Tailscale for UGOS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Overview</a><a href="help.html">Help</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy Policy</a><a href="license.html">License Agreement &amp; Terms</a><a href="https://github.com/emulienfou/ugos-tailscale">Source code</a></nav>
+<h1>Technical Support</h1>
+<p class="meta">Tailscale for UGOS · Developer: David Sanchez</p>
+
+<p>Most questions are answered in the <a href="help.html">Help guide</a>, including the <a href="help.html#troubleshooting">troubleshooting section</a>.</p>
+
+<h2>Report a problem or ask a question</h2>
+<p>Open an issue at <a href="https://github.com/emulienfou/ugos-tailscale/issues">github.com/emulienfou/ugos-tailscale/issues</a>. Please write in English. To help fix it quickly, include:</p>
+<ol>
+  <li>The app version, shown in App Center (for example <code>104.7.0.0001</code>).</li>
+  <li>Your NAS model and UGOS Pro version.</li>
+  <li>What you did, what you expected, and what happened, with any error message.</li>
+  <li>The relevant lines of the container log (UGOS Docker app › the app's container › log).</li>
+</ol>
+<p><strong>Never post your auth key</strong>, your Tailscale account details or other private information. If you posted a key by mistake, revoke it in the Tailscale admin console (Settings › Keys).</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Why is the app version 104.7.0 and not 1.104.7?</h3>
+<p>UGOS version numbers allow at most two digits in the middle part, so Tailscale <code>1.104.7</code> becomes app version <code>104.7.0</code>. Each release lists the exact Tailscale version.</p>
+<h3>Does the app have a web page?</h3>
+<p>No. Set it up in App Center, and see your devices in the <a href="https://login.tailscale.com/admin/machines">Tailscale admin console</a> or the Tailscale app on your phone or computer.</p>
+<h3>Do I need to open ports on my router?</h3>
+<p>No. Tailscale connects your devices without port forwarding, even behind carrier-grade NAT.</p>
+<h3>Is this the official Tailscale app?</h3>
+<p>No. It is an unofficial package of the official open-source Tailscale container, and is not affiliated with Tailscale Inc. For questions about Tailscale itself or your Tailscale account, see <a href="https://tailscale.com/kb">tailscale.com/kb</a>.</p>
+</main>
+</body>
+</html>

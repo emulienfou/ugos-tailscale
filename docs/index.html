@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailscale for UGOS</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+<style>
+  main { max-width: 1040px; }
+  .hero { display: flex; align-items: center; gap: 22px; margin: 8px 0 6px; }
+  .hero img { width: 88px; height: 88px; flex: none; }
+  .hero h1 { font-size: 32px; margin: 0; }
+  .hero p { margin: 4px 0 0; color: #646a73; font-size: 17px; }
+  .tag { display: inline-block; font-size: 12.5px; padding: 2px 9px; border-radius: 10px; background: #fdf0e0; color: #b4610b; margin-left: 6px; vertical-align: 3px; font-weight: 500; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 26px 0 8px; }
+  .card { border: 1px solid #e3e5e8; border-radius: 14px; padding: 18px 20px; background: #fafbfc; }
+  .card .n { display: inline-flex; width: 28px; height: 28px; border-radius: 50%; background: #2c6cf6; color: #fff; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; }
+  .card h3 { margin: 10px 0 6px; font-size: 17px; }
+  .card p { margin: 0; font-size: 15px; color: #3d424b; }
+  .grid2 { display: grid; grid-template-columns: 1.1fr .9fr; gap: 16px; margin-top: 16px; }
+  .setting { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid #eceef2; font-size: 15px; }
+  .setting:last-child { border-bottom: 0; }
+  .setting span:last-child { color: #646a73; text-align: right; }
+  .feat { list-style: none; padding: 0; margin: 0; }
+  .feat li { padding: 7px 0 7px 26px; position: relative; font-size: 15px; }
+  .feat li::before { content: ""; position: absolute; left: 4px; top: 14px; width: 9px; height: 9px; border-radius: 50%; background: #1fa463; }
+  .card h2 { margin: 0 0 8px; font-size: 18px; }
+  @media (prefers-color-scheme: dark) {
+    .hero p { color: #9aa0a8; }
+    .card { background: #1e2023; border-color: #33363b; }
+    .card p { color: #c9ccd1; }
+    .setting { border-color: #2c2f33; }
+    .setting span:last-child { color: #9aa0a8; }
+    .tag { background: #3d2f1c; color: #f5a442; }
+  }
+  @media (max-width: 760px) {
+    .steps, .grid2 { grid-template-columns: 1fr; }
+    .hero img { width: 64px; height: 64px; }
+    .hero h1 { font-size: 25px; }
+    .hero p { font-size: 15.5px; }
+    .setting { flex-direction: column; gap: 2px; }
+    .setting span:last-child { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html" aria-current="page">Overview</a><a href="help.html">Help</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="license.html">License Agreement &amp; Terms</a><a href="https://github.com/emulienfou/ugos-tailscale">Source code</a></nav>
+
+<div class="hero" id="top">
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Tailscale for UGOS <span class="tag">Unofficial</span></h1>
+    <p>Private remote access to your UGREEN NAS through your own Tailscale network. No router ports to open.</p>
+  </div>
+</div>
+
+<div class="steps">
+  <div class="card"><span class="n">1</span><h3>Get an auth key</h3><p>Create a free Tailscale account, then generate an auth key in the admin console under Settings › Keys.</p></div>
+  <div class="card"><span class="n">2</span><h3>Install in App Center</h3><p>Paste the key into the app's settings and start it. The NAS joins your tailnet in a few seconds.</p></div>
+  <div class="card"><span class="n">3</span><h3>Connect from anywhere</h3><p>With Tailscale on your phone or laptop, open the NAS at its Tailscale address, as if you were at home.</p></div>
+</div>
+
+<div class="grid2" id="setup">
+  <div class="card">
+    <h2>App settings</h2>
+    <div class="setting"><span>Tailscale auth key</span><span>tskey-auth-… (required)</span></div>
+    <div class="setting"><span>Device name</span><span>ugreen-nas (optional)</span></div>
+    <div class="setting"><span>Subnet routes</span><span>192.168.1.0/24 (optional)</span></div>
+    <div class="setting"><span>Extra tailscale up options</span><span>for advanced users (optional)</span></div>
+  </div>
+  <div class="card">
+    <h2>Reach your NAS</h2>
+    <div class="setting"><span>UGOS</span><span>https://100.x.y.z:9443</span></div>
+    <div class="setting"><span>UGREEN NAS app</span><span>100.x.y.z</span></div>
+    <div class="setting"><span>SMB file sharing</span><span>smb://100.x.y.z</span></div>
+    <div class="setting"><span>MagicDNS name</span><span>ugreen-nas</span></div>
+  </div>
+</div>
+
+<div class="grid2" id="features">
+  <div class="card">
+    <h2>What you get</h2>
+    <ul class="feat">
+      <li>The official, unmodified Tailscale container</li>
+      <li>Works behind carrier-grade NAT, no port forwarding</li>
+      <li>Every NAS service on the Tailscale address</li>
+      <li>Optional subnet routes to your home network</li>
+      <li>Tailscale log uploads turned off</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Good to know</h2>
+    <p>Tailscale is a service of Tailscale Inc. and needs a Tailscale account. This app is an unofficial package, provided by its developer, David Sanchez, and is not affiliated with Tailscale Inc. UGREEN only distributes it through App Center. Read the <a href="privacy.html">Privacy Policy</a> and the <a href="license.html">License Agreement and Terms of Use</a> before installing.</p>
+  </div>
+</div>
+</main>
+</body>
+</html>
