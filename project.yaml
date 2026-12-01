@@ -22,7 +22,7 @@ technical_support_link:
 i18n:
   en-US:
     name: "Tailscale for UGOS"
-    description: "Connect your NAS to your own Tailscale network (tailnet) for private remote access from your phone and computers, without opening router ports. Once connected, open UGOS, SMB file shares and other NAS services at the NAS's Tailscale address, and optionally make your home network reachable as a subnet route. Set it up entirely in App Center with an auth key from your Tailscale account. Requires a Tailscale account. Unofficial package of the official open-source Tailscale container, not affiliated with Tailscale Inc."
+    description: "Connect your NAS to your own Tailscale network (tailnet) for private remote access from your phone and computers, without opening router ports. The NAS works as a Tailscale subnet router: your devices reach the NAS, and the other devices on the local networks you choose, at their usual local addresses, for UGOS, SMB file shares and other services. Set it up entirely in App Center with an auth key from your Tailscale account. Requires a Tailscale account. Unofficial package of the official open-source Tailscale container, not affiliated with Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -30,7 +30,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   zh-CN:
     name: "Tailscale for UGOS"
-    description: "将 NAS 接入您自己的 Tailscale 网络（tailnet），无需在路由器上开放端口，即可从手机和电脑私密地远程访问 NAS。连接后，可通过 NAS 的 Tailscale 地址访问 UGOS、SMB 文件共享和其他 NAS 服务，还可选择将家庭网络作为子网路由开放访问。只需在应用中心填写 Tailscale 账户的认证密钥即可完成设置。需要 Tailscale 账户。本应用是官方开源 Tailscale 容器的非官方打包版本，与 Tailscale Inc. 无关。"
+    description: "将 NAS 接入您自己的 Tailscale 网络（tailnet），无需在路由器上开放端口，即可从手机和电脑私密地远程访问 NAS。NAS 作为 Tailscale 子网路由器运行：您的设备可通过常用的本地地址访问 NAS 以及您所选本地网络中的其他设备，使用 UGOS、SMB 文件共享和其他服务。只需在应用中心填写 Tailscale 账户的认证密钥即可完成设置。需要 Tailscale 账户。本应用是官方开源 Tailscale 容器的非官方打包版本，与 Tailscale Inc. 无关。"
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -38,7 +38,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   zh-TW:
     name: "Tailscale for UGOS"
-    description: "將 NAS 加入您自己的 Tailscale 網路（tailnet），無需在路由器上開放連接埠，即可從手機和電腦私密地遠端存取 NAS。連線後，可透過 NAS 的 Tailscale 位址存取 UGOS、SMB 檔案共用和其他 NAS 服務，也可選擇將家用網路作為子網路由開放存取。只需在應用程式中心填寫 Tailscale 帳戶的驗證金鑰即可完成設定。需要 Tailscale 帳戶。本應用是官方開源 Tailscale 容器的非官方封裝版本，與 Tailscale Inc. 無關。"
+    description: "將 NAS 加入您自己的 Tailscale 網路（tailnet），無需在路由器上開放連接埠，即可從手機和電腦私密地遠端存取 NAS。NAS 作為 Tailscale 子網路由器運作：您的裝置可透過平常的本機位址存取 NAS 以及您所選本機網路中的其他裝置，使用 UGOS、SMB 檔案共用和其他服務。只需在應用程式中心填寫 Tailscale 帳戶的驗證金鑰即可完成設定。需要 Tailscale 帳戶。本應用是官方開源 Tailscale 容器的非官方封裝版本，與 Tailscale Inc. 無關。"
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -46,7 +46,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   de-DE:
     name: "Tailscale for UGOS"
-    description: "Verbinden Sie Ihr NAS mit Ihrem eigenen Tailscale-Netzwerk (Tailnet) für privaten Fernzugriff von Smartphone und Computer, ohne Ports am Router zu öffnen. Danach erreichen Sie UGOS, SMB-Freigaben und andere NAS-Dienste über die Tailscale-Adresse des NAS und können Ihr Heimnetz optional als Subnetz-Route freigeben. Die Einrichtung erfolgt vollständig im App Center mit einem Auth-Key aus Ihrem Tailscale-Konto. Erfordert ein Tailscale-Konto. Inoffizielles Paket des offiziellen Open-Source-Containers von Tailscale, nicht mit Tailscale Inc. verbunden."
+    description: "Verbinden Sie Ihr NAS mit Ihrem eigenen Tailscale-Netzwerk (Tailnet) für privaten Fernzugriff von Smartphone und Computer, ohne Ports am Router zu öffnen. Das NAS arbeitet als Tailscale-Subnetz-Router: Ihre Geräte erreichen das NAS und die anderen Geräte der gewählten lokalen Netze unter ihren gewohnten lokalen Adressen, für UGOS, SMB-Freigaben und andere Dienste. Die Einrichtung erfolgt vollständig im App Center mit einem Auth-Key aus Ihrem Tailscale-Konto. Erfordert ein Tailscale-Konto. Inoffizielles Paket des offiziellen Open-Source-Containers von Tailscale, nicht mit Tailscale Inc. verbunden."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -54,7 +54,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   ja-JP:
     name: "Tailscale for UGOS"
-    description: "NAS をご自身の Tailscale ネットワーク（tailnet）に接続し、ルーターのポートを開けずにスマートフォンやパソコンからプライベートにリモートアクセスできます。接続後は NAS の Tailscale アドレスで UGOS、SMB ファイル共有、その他の NAS サービスにアクセスでき、必要に応じてホームネットワークをサブネットルートとして公開できます。設定は App Center で Tailscale アカウントの認証キーを入力するだけです。Tailscale アカウントが必要です。公式のオープンソース Tailscale コンテナーの非公式パッケージで、Tailscale Inc. とは関係ありません。"
+    description: "NAS をご自身の Tailscale ネットワーク（tailnet）に接続し、ルーターのポートを開けずにスマートフォンやパソコンからプライベートにリモートアクセスできます。NAS は Tailscale のサブネットルーターとして動作し、お使いのデバイスから NAS や選択したローカルネットワーク上の他のデバイスに、普段のローカルアドレスで UGOS、SMB ファイル共有、その他のサービスにアクセスできます。設定は App Center で Tailscale アカウントの認証キーを入力するだけです。Tailscale アカウントが必要です。公式のオープンソース Tailscale コンテナーの非公式パッケージで、Tailscale Inc. とは関係ありません。"
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -62,7 +62,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   fr-FR:
     name: "Tailscale for UGOS"
-    description: "Connectez votre NAS à votre propre réseau Tailscale (tailnet) pour un accès à distance privé depuis votre téléphone et vos ordinateurs, sans ouvrir de ports sur votre box. Une fois connecté, ouvrez UGOS, les partages SMB et les autres services du NAS via son adresse Tailscale, et rendez éventuellement votre réseau domestique accessible en tant que route de sous-réseau. Tout se configure dans l'App Center avec une clé d'authentification de votre compte Tailscale. Nécessite un compte Tailscale. Paquet non officiel du conteneur open source officiel de Tailscale, sans lien avec Tailscale Inc."
+    description: "Connectez votre NAS à votre propre réseau Tailscale (tailnet) pour un accès à distance privé depuis votre téléphone et vos ordinateurs, sans ouvrir de ports sur votre box. Le NAS sert de routeur de sous-réseau Tailscale : vos appareils accèdent au NAS, et aux autres appareils des réseaux locaux que vous choisissez, à leurs adresses locales habituelles, pour UGOS, les partages SMB et les autres services. Tout se configure dans l'App Center avec une clé d'authentification de votre compte Tailscale. Nécessite un compte Tailscale. Paquet non officiel du conteneur open source officiel de Tailscale, sans lien avec Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -70,7 +70,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   nl-NL:
     name: "Tailscale for UGOS"
-    description: "Verbind je NAS met je eigen Tailscale-netwerk (tailnet) voor privétoegang op afstand vanaf je telefoon en computers, zonder poorten op je router te openen. Daarna open je UGOS, SMB-shares en andere NAS-diensten via het Tailscale-adres van de NAS, en maak je desgewenst je thuisnetwerk bereikbaar als subnetroute. Je stelt alles in via App Center met een auth key uit je Tailscale-account. Vereist een Tailscale-account. Onofficieel pakket van de officiële opensource-container van Tailscale, niet verbonden aan Tailscale Inc."
+    description: "Verbind je NAS met je eigen Tailscale-netwerk (tailnet) voor privétoegang op afstand vanaf je telefoon en computers, zonder poorten op je router te openen. De NAS werkt als Tailscale-subnetrouter: je apparaten bereiken de NAS, en de andere apparaten in de lokale netwerken die je kiest, op hun gewone lokale adressen, voor UGOS, SMB-shares en andere diensten. Je stelt alles in via App Center met een auth key uit je Tailscale-account. Vereist een Tailscale-account. Onofficieel pakket van de officiële opensource-container van Tailscale, niet verbonden aan Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -78,7 +78,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   pt-PT:
     name: "Tailscale for UGOS"
-    description: "Ligue o seu NAS à sua própria rede Tailscale (tailnet) para acesso remoto privado a partir do telemóvel e dos computadores, sem abrir portas no router. Depois de ligado, abra o UGOS, as partilhas SMB e outros serviços do NAS através do endereço Tailscale do NAS e, se quiser, torne a sua rede doméstica acessível como rota de sub-rede. Configura-se totalmente no App Center com uma chave de autenticação da sua conta Tailscale. Requer uma conta Tailscale. Pacote não oficial do contentor oficial de código aberto da Tailscale, sem ligação à Tailscale Inc."
+    description: "Ligue o seu NAS à sua própria rede Tailscale (tailnet) para acesso remoto privado a partir do telemóvel e dos computadores, sem abrir portas no router. O NAS funciona como router de sub-rede Tailscale: os seus dispositivos acedem ao NAS, e aos outros dispositivos das redes locais que escolher, nos endereços locais habituais, para o UGOS, partilhas SMB e outros serviços. Configura-se totalmente no App Center com uma chave de autenticação da sua conta Tailscale. Requer uma conta Tailscale. Pacote não oficial do contentor oficial de código aberto da Tailscale, sem ligação à Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -86,7 +86,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   es-ES:
     name: "Tailscale for UGOS"
-    description: "Conecta tu NAS a tu propia red Tailscale (tailnet) para acceder a él de forma remota y privada desde tu móvil y tus ordenadores, sin abrir puertos en el router. Una vez conectado, abre UGOS, las carpetas compartidas SMB y otros servicios del NAS mediante su dirección de Tailscale y, si quieres, haz accesible tu red doméstica como ruta de subred. Se configura por completo en el App Center con una clave de autenticación de tu cuenta de Tailscale. Requiere una cuenta de Tailscale. Paquete no oficial del contenedor oficial de código abierto de Tailscale, sin relación con Tailscale Inc."
+    description: "Conecta tu NAS a tu propia red Tailscale (tailnet) para acceder a él de forma remota y privada desde tu móvil y tus ordenadores, sin abrir puertos en el router. El NAS funciona como enrutador de subred de Tailscale: tus dispositivos acceden al NAS, y a los demás dispositivos de las redes locales que elijas, en sus direcciones locales habituales, para UGOS, las carpetas compartidas SMB y otros servicios. Se configura por completo en el App Center con una clave de autenticación de tu cuenta de Tailscale. Requiere una cuenta de Tailscale. Paquete no oficial del contenedor oficial de código abierto de Tailscale, sin relación con Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -94,7 +94,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   it-IT:
     name: "Tailscale for UGOS"
-    description: "Collega il tuo NAS alla tua rete Tailscale (tailnet) per accedervi da remoto in modo privato da smartphone e computer, senza aprire porte sul router. Una volta connesso, apri UGOS, le condivisioni SMB e gli altri servizi del NAS tramite il suo indirizzo Tailscale e, se vuoi, rendi raggiungibile la rete di casa come route di sottorete. Si configura interamente nell'App Center con una chiave di autenticazione del tuo account Tailscale. Richiede un account Tailscale. Pacchetto non ufficiale del container open source ufficiale di Tailscale, non affiliato a Tailscale Inc."
+    description: "Collega il tuo NAS alla tua rete Tailscale (tailnet) per accedervi da remoto in modo privato da smartphone e computer, senza aprire porte sul router. Il NAS funziona da router di sottorete Tailscale: i tuoi dispositivi raggiungono il NAS, e gli altri dispositivi delle reti locali che scegli, ai loro soliti indirizzi locali, per UGOS, le condivisioni SMB e gli altri servizi. Si configura interamente nell'App Center con una chiave di autenticazione del tuo account Tailscale. Richiede un account Tailscale. Pacchetto non ufficiale del container open source ufficiale di Tailscale, non affiliato a Tailscale Inc."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -102,7 +102,7 @@ i18n:
     publisher_link: https://davidsanchez.me
   ko-KR:
     name: "Tailscale for UGOS"
-    description: "라우터 포트를 열지 않고도 휴대폰과 컴퓨터에서 비공개로 원격 접속할 수 있도록 NAS를 사용자의 Tailscale 네트워크(tailnet)에 연결합니다. 연결 후에는 NAS의 Tailscale 주소로 UGOS, SMB 파일 공유 및 기타 NAS 서비스에 접속할 수 있으며, 필요하면 홈 네트워크를 서브넷 경로로 접속 가능하게 할 수 있습니다. Tailscale 계정의 인증 키를 입력하기만 하면 앱 센터에서 모든 설정이 끝납니다. Tailscale 계정이 필요합니다. 공식 오픈 소스 Tailscale 컨테이너의 비공식 패키지이며 Tailscale Inc.와 관련이 없습니다."
+    description: "라우터 포트를 열지 않고도 휴대폰과 컴퓨터에서 비공개로 원격 접속할 수 있도록 NAS를 사용자의 Tailscale 네트워크(tailnet)에 연결합니다. NAS는 Tailscale 서브넷 라우터로 작동하므로, 사용자의 기기에서 NAS와 선택한 로컬 네트워크의 다른 기기에 평소의 로컬 주소로 접속해 UGOS, SMB 파일 공유 및 기타 서비스를 사용할 수 있습니다. Tailscale 계정의 인증 키를 입력하기만 하면 앱 센터에서 모든 설정이 끝납니다. Tailscale 계정이 필요합니다. 공식 오픈 소스 Tailscale 컨테이너의 비공식 패키지이며 Tailscale Inc.와 관련이 없습니다."
     author: David Sanchez
     official: https://github.com/emulienfou/ugos-tailscale
     help: https://emulienfou.github.io/ugos-tailscale/help.html
@@ -147,117 +147,41 @@ parameters:
       ko-KR:
         name: "Tailscale 인증 키"
         description: "Tailscale 관리 콘솔(Settings › Keys)에서 만든 tskey-auth-로 시작하는 인증 키입니다. 처음에 NAS를 tailnet에 추가할 때 사용됩니다."
-  - key: TS_HOSTNAME
-    type: string
-    required: false
-    changeable: true
-    i18n:
-      en-US:
-        name: "Device name (optional)"
-        description: "Name of the NAS in your tailnet, for example ugreen-nas. Letters, digits and hyphens. Leave empty to use the NAS's own name."
-      zh-CN:
-        name: "设备名称（可选）"
-        description: "NAS 在 tailnet 中的名称，例如 ugreen-nas。可使用字母、数字和连字符。留空则使用 NAS 自身的名称。"
-      zh-TW:
-        name: "裝置名稱（選填）"
-        description: "NAS 在 tailnet 中的名稱，例如 ugreen-nas。可使用字母、數字和連字號。留空則使用 NAS 本身的名稱。"
-      de-DE:
-        name: "Gerätename (optional)"
-        description: "Name des NAS in Ihrem Tailnet, z. B. ugreen-nas. Buchstaben, Ziffern und Bindestriche. Leer lassen, um den Namen des NAS zu verwenden."
-      ja-JP:
-        name: "デバイス名（任意）"
-        description: "tailnet での NAS の名前（例：ugreen-nas）。英字、数字、ハイフンが使えます。空欄にすると NAS 自体の名前を使用します。"
-      fr-FR:
-        name: "Nom de l'appareil (facultatif)"
-        description: "Nom du NAS dans votre tailnet, par exemple ugreen-nas. Lettres, chiffres et tirets. Laissez vide pour utiliser le nom du NAS."
-      nl-NL:
-        name: "Apparaatnaam (optioneel)"
-        description: "Naam van de NAS in je tailnet, bijvoorbeeld ugreen-nas. Letters, cijfers en koppeltekens. Laat leeg om de naam van de NAS zelf te gebruiken."
-      pt-PT:
-        name: "Nome do dispositivo (opcional)"
-        description: "Nome do NAS na sua tailnet, por exemplo ugreen-nas. Letras, algarismos e hífenes. Deixe em branco para usar o nome do próprio NAS."
-      es-ES:
-        name: "Nombre del dispositivo (opcional)"
-        description: "Nombre del NAS en tu tailnet, por ejemplo ugreen-nas. Letras, números y guiones. Déjalo vacío para usar el nombre del propio NAS."
-      it-IT:
-        name: "Nome del dispositivo (facoltativo)"
-        description: "Nome del NAS nella tua tailnet, ad esempio ugreen-nas. Lettere, cifre e trattini. Lascia vuoto per usare il nome del NAS."
-      ko-KR:
-        name: "기기 이름(선택 사항)"
-        description: "tailnet에서 사용할 NAS 이름입니다(예: ugreen-nas). 영문자, 숫자, 하이픈을 사용할 수 있습니다. 비워 두면 NAS 자체 이름을 사용합니다."
   - key: TS_ROUTES
     type: string
-    required: false
+    required: true
     changeable: true
     i18n:
       en-US:
-        name: "Subnet routes (optional)"
-        description: "Local networks to make reachable from your tailnet, comma-separated, for example 192.168.1.0/24. Approve them in the Tailscale admin console. Leave empty to share only the NAS."
+        name: "Subnet routes"
+        description: "Local networks to reach through the NAS, comma-separated. Include the NAS's own network, for example 192.168.1.0/24. Approve them once in the Tailscale admin console."
       zh-CN:
-        name: "子网路由（可选）"
-        description: "要从 tailnet 访问的本地网络，以逗号分隔，例如 192.168.1.0/24。需在 Tailscale 管理控制台中批准。留空则只开放 NAS 本身。"
+        name: "子网路由"
+        description: "要通过 NAS 访问的本地网络，以逗号分隔。请包含 NAS 所在的网络，例如 192.168.1.0/24。需在 Tailscale 管理控制台中批准一次。"
       zh-TW:
-        name: "子網路由（選填）"
-        description: "要從 tailnet 存取的本機網路，以逗號分隔，例如 192.168.1.0/24。需在 Tailscale 管理主控台中核准。留空則只開放 NAS 本身。"
+        name: "子網路由"
+        description: "要透過 NAS 存取的本機網路，以逗號分隔。請包含 NAS 所在的網路，例如 192.168.1.0/24。需在 Tailscale 管理主控台中核准一次。"
       de-DE:
-        name: "Subnetz-Routen (optional)"
-        description: "Lokale Netze, die aus dem Tailnet erreichbar sein sollen, durch Kommas getrennt, z. B. 192.168.1.0/24. In der Tailscale-Admin-Konsole freigeben. Leer lassen, um nur das NAS freizugeben."
+        name: "Subnetz-Routen"
+        description: "Lokale Netze, die über das NAS erreichbar sein sollen, durch Kommas getrennt. Geben Sie das Netz des NAS an, z. B. 192.168.1.0/24. Einmalig in der Tailscale-Admin-Konsole freigeben."
       ja-JP:
-        name: "サブネットルート（任意）"
-        description: "tailnet からアクセスできるようにするローカルネットワーク（カンマ区切り、例：192.168.1.0/24）。Tailscale 管理コンソールで承認してください。空欄にすると NAS のみを共有します。"
+        name: "サブネットルート"
+        description: "NAS 経由でアクセスするローカルネットワーク（カンマ区切り）。NAS 自体のネットワーク（例：192.168.1.0/24）を含めてください。Tailscale 管理コンソールで一度承認してください。"
       fr-FR:
-        name: "Routes de sous-réseau (facultatif)"
-        description: "Réseaux locaux à rendre accessibles depuis votre tailnet, séparés par des virgules, par exemple 192.168.1.0/24. Approuvez-les dans la console d'administration Tailscale. Laissez vide pour ne partager que le NAS."
+        name: "Routes de sous-réseau"
+        description: "Réseaux locaux à atteindre via le NAS, séparés par des virgules. Incluez le réseau du NAS, par exemple 192.168.1.0/24. Approuvez-les une fois dans la console d'administration Tailscale."
       nl-NL:
-        name: "Subnetroutes (optioneel)"
-        description: "Lokale netwerken die vanuit je tailnet bereikbaar moeten zijn, gescheiden door komma's, bijvoorbeeld 192.168.1.0/24. Keur ze goed in de Tailscale-beheerconsole. Laat leeg om alleen de NAS te delen."
+        name: "Subnetroutes"
+        description: "Lokale netwerken die je via de NAS wilt bereiken, gescheiden door komma's. Neem het netwerk van de NAS op, bijvoorbeeld 192.168.1.0/24. Keur ze één keer goed in de Tailscale-beheerconsole."
       pt-PT:
-        name: "Rotas de sub-rede (opcional)"
-        description: "Redes locais a tornar acessíveis a partir da tailnet, separadas por vírgulas, por exemplo 192.168.1.0/24. Aprove-as na consola de administração Tailscale. Deixe em branco para partilhar apenas o NAS."
+        name: "Rotas de sub-rede"
+        description: "Redes locais a alcançar através do NAS, separadas por vírgulas. Inclua a rede do NAS, por exemplo 192.168.1.0/24. Aprove-as uma vez na consola de administração Tailscale."
       es-ES:
-        name: "Rutas de subred (opcional)"
-        description: "Redes locales que quieres hacer accesibles desde tu tailnet, separadas por comas, por ejemplo 192.168.1.0/24. Apruébalas en la consola de administración de Tailscale. Déjalo vacío para compartir solo el NAS."
+        name: "Rutas de subred"
+        description: "Redes locales a las que acceder a través del NAS, separadas por comas. Incluye la red del NAS, por ejemplo 192.168.1.0/24. Apruébalas una vez en la consola de administración de Tailscale."
       it-IT:
-        name: "Route di sottorete (facoltativo)"
-        description: "Reti locali da rendere raggiungibili dalla tailnet, separate da virgole, ad esempio 192.168.1.0/24. Approvale nella console di amministrazione Tailscale. Lascia vuoto per condividere solo il NAS."
+        name: "Route di sottorete"
+        description: "Reti locali da raggiungere tramite il NAS, separate da virgole. Includi la rete del NAS, ad esempio 192.168.1.0/24. Approvale una volta nella console di amministrazione Tailscale."
       ko-KR:
-        name: "서브넷 경로(선택 사항)"
-        description: "tailnet에서 접속할 수 있게 할 로컬 네트워크를 쉼표로 구분해 입력합니다(예: 192.168.1.0/24). Tailscale 관리 콘솔에서 승인하세요. 비워 두면 NAS만 공유합니다."
-  - key: TS_EXTRA_ARGS
-    type: string
-    required: false
-    changeable: true
-    i18n:
-      en-US:
-        name: "Extra tailscale up options (optional)"
-        description: "Advanced: more options for tailscale up, separated by spaces, for example --advertise-tags=tag:nas. DNS settings from Tailscale are always off on the NAS."
-      zh-CN:
-        name: "tailscale up 附加选项（可选）"
-        description: "高级：tailscale up 的其他选项，以空格分隔，例如 --advertise-tags=tag:nas。NAS 上始终不使用 Tailscale 的 DNS 设置。"
-      zh-TW:
-        name: "tailscale up 額外選項（選填）"
-        description: "進階：tailscale up 的其他選項，以空格分隔，例如 --advertise-tags=tag:nas。NAS 上一律不使用 Tailscale 的 DNS 設定。"
-      de-DE:
-        name: "Zusätzliche Optionen für tailscale up (optional)"
-        description: "Für Fortgeschrittene: weitere Optionen für tailscale up, durch Leerzeichen getrennt, z. B. --advertise-tags=tag:nas. DNS-Einstellungen von Tailscale bleiben auf dem NAS immer aus."
-      ja-JP:
-        name: "tailscale up の追加オプション（任意）"
-        description: "上級者向け：tailscale up に渡す追加オプション（スペース区切り、例：--advertise-tags=tag:nas）。NAS では Tailscale の DNS 設定は常にオフです。"
-      fr-FR:
-        name: "Options supplémentaires de tailscale up (facultatif)"
-        description: "Avancé : autres options de tailscale up, séparées par des espaces, par exemple --advertise-tags=tag:nas. Les réglages DNS de Tailscale restent toujours désactivés sur le NAS."
-      nl-NL:
-        name: "Extra opties voor tailscale up (optioneel)"
-        description: "Geavanceerd: meer opties voor tailscale up, gescheiden door spaties, bijvoorbeeld --advertise-tags=tag:nas. DNS-instellingen van Tailscale staan op de NAS altijd uit."
-      pt-PT:
-        name: "Opções adicionais do tailscale up (opcional)"
-        description: "Avançado: mais opções para o tailscale up, separadas por espaços, por exemplo --advertise-tags=tag:nas. As definições de DNS do Tailscale ficam sempre desativadas no NAS."
-      es-ES:
-        name: "Opciones adicionales de tailscale up (opcional)"
-        description: "Avanzado: más opciones para tailscale up, separadas por espacios, por ejemplo --advertise-tags=tag:nas. La configuración DNS de Tailscale siempre está desactivada en el NAS."
-      it-IT:
-        name: "Opzioni aggiuntive di tailscale up (facoltativo)"
-        description: "Avanzato: altre opzioni per tailscale up, separate da spazi, ad esempio --advertise-tags=tag:nas. Le impostazioni DNS di Tailscale restano sempre disattivate sul NAS."
-      ko-KR:
-        name: "tailscale up 추가 옵션(선택 사항)"
-        description: "고급: tailscale up에 전달할 추가 옵션을 공백으로 구분해 입력합니다(예: --advertise-tags=tag:nas). NAS에서는 Tailscale의 DNS 설정이 항상 꺼져 있습니다."
+        name: "서브넷 경로"
+        description: "NAS를 통해 접속할 로컬 네트워크를 쉼표로 구분해 입력합니다. NAS가 있는 네트워크를 포함하세요(예: 192.168.1.0/24). Tailscale 관리 콘솔에서 한 번 승인하세요."

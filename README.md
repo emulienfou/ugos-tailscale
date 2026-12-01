@@ -11,20 +11,16 @@ The official [Tailscale](https://tailscale.com) container, packaged as an App Ce
 One container, the same setup as UGREEN's guide [How to Access Your UGREEN NAS Remotely](https://ai.ugreen.com/blogs/how-to/ugreen-nas-remote-access):
 
 - the official, unmodified `tailscale/tailscale` image, pinned to a release tag (never `latest`)
-- host network, `/dev/net/tun`, `NET_ADMIN` and `NET_RAW`, so every NAS service (UGOS on 9999/9443, SMB, other apps) answers on the NAS's Tailscale address
+- its own Docker network with `/dev/net/tun`, `NET_ADMIN` and `NET_RAW`, working as a **subnet router**: your devices reach the NAS (UGOS on 9999/9443, SMB, other apps) and your home network at their usual local addresses
+- appears in your tailnet as `ugreen-nas`; state in the app's `tailscale-state` folder
 - configured entirely from the App Center settings; there is no web UI
-- `TS_ACCEPT_DNS=false`, so the NAS keeps its own DNS
-- `TS_AUTH_ONCE=true`: the auth key is only used when the NAS isn't signed in yet
-- `--no-logs-no-support`: no log uploads to Tailscale Inc.
 
 ## App settings
 
 | Setting | Variable | |
 |---|---|---|
 | Tailscale auth key | `TS_AUTHKEY` | Required. From the admin console, **Settings › Keys** (`tskey-auth-…`) |
-| Device name | `TS_HOSTNAME` | Optional, for example `ugreen-nas` |
-| Subnet routes | `TS_ROUTES` | Optional, for example `192.168.1.0/24`. Approve them in the admin console |
-| Extra tailscale up options | `TS_EXTRA_ARGS` | Optional, extra `tailscale up` options |
+| Subnet routes | `TS_ROUTES` | Required. Your home network, for example `192.168.1.0/24`. Approve it in the admin console |
 
 Change them in App Center, then restart the app.
 
@@ -32,8 +28,8 @@ Change them in App Center, then restart the app.
 
 1. Download the latest `.upk` from [Releases](../../releases).
 2. In UGOS Pro, open **App Center › Manual Install** and choose the file. The NAS must be authorized for developer packages.
-3. Enter your auth key and start the app. The NAS appears under **Machines** in the [admin console](https://login.tailscale.com/admin/machines). Disable its key expiry there.
-4. From a device running Tailscale, open `https://100.x.y.z:9443` (UGOS), `smb://100.x.y.z`, or use `100.x.y.z` in the UGREEN NAS app.
+3. Enter your auth key and your home network, and start the app. `ugreen-nas` appears under **Machines** in the [admin console](https://login.tailscale.com/admin/machines): approve its subnet routes and disable its key expiry there.
+4. From a device running Tailscale, use the NAS's local IP as at home: `https://192.168.1.20:9443` (UGOS), `smb://192.168.1.20`, or the same IP in the UGREEN NAS app.
 
 See the [help page](https://emulienfou.github.io/ugos-tailscale/help.html) for details and troubleshooting.
 
@@ -50,7 +46,7 @@ Requirements: Docker, and UGREEN's [`ugcli`](https://developer.ugnas.com/en/doc/
 ./scripts/pack.sh          # ugcli check + pack with the next build number (from BUILD)
 ```
 
-`ugcli` warns about the host network, the capabilities and the device. Tailscale needs them to create its network interface. Commit `BUILD` after packing: UGOS only upgrades in place when the build number is higher.
+`ugcli` warns about the capabilities and the device. Tailscale needs them to create its network interface. Commit `BUILD` after packing: UGOS only upgrades in place when the build number is higher.
 
 [`extras/install-risk.yaml`](extras/install-risk.yaml) holds an installation notice in 11 languages. It covers the third-party service, the container's privileges and acceptance of the policies. ugcli 1.1.0.25 doesn't support `install_risk` yet; add the block back to `project.yaml` when packing with ugcli 1.1.0.31 or later.
 

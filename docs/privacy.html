@@ -19,13 +19,13 @@ Developer: David Sanchez · Effective date: 30 November 2026</p>
 <h2>1. Data stored on your NAS</h2>
 <table>
   <tr><th>Data</th><th>Where</th><th>Why</th></tr>
-  <tr><td>Tailscale auth key, and the optional device name, subnet routes and extra options you enter</td><td>The app's settings in UGOS</td><td>To add the NAS to your tailnet with the options you chose</td></tr>
-  <tr><td>The NAS's Tailscale keys (machine and node keys), its settings and the list of your tailnet's devices</td><td>The app's <code>state</code> folder on the NAS</td><td>To stay signed in to Tailscale across restarts</td></tr>
+  <tr><td>Tailscale auth key and subnet routes you enter</td><td>The app's settings in UGOS</td><td>To add the NAS to your tailnet with the options you chose</td></tr>
+  <tr><td>The NAS's Tailscale keys (machine and node keys), its settings and the list of your tailnet's devices</td><td>The app's <code>tailscale-state</code> folder on the NAS</td><td>To stay signed in to Tailscale across restarts</td></tr>
 </table>
-<p>Uninstalling the app deletes its <code>state</code> folder. The app does not read, scan or upload any of your files.</p>
+<p>Uninstalling the app deletes its <code>tailscale-state</code> folder. The app does not read, scan or upload any of your files.</p>
 
 <h2>2. Data the developer receives</h2>
-<p>None. The app has no analytics, no telemetry, no advertising and no developer-run servers. Tailscale's own log uploads (to <code>log.tailscale.com</code>) are turned off with <code>--no-logs-no-support</code>.</p>
+<p>None. The app has no analytics, no telemetry, no advertising and no developer-run servers.</p>
 
 <h2>3. Data shared with Tailscale Inc.</h2>
 <p>Tailscale is a service run by Tailscale Inc. When the app signs the NAS in with your auth key, and while it stays connected, the NAS's Tailscale software sends Tailscale's <strong>coordination server</strong> (<code>controlplane.tailscale.com</code>) what it needs to connect your devices:</p>
@@ -34,14 +34,15 @@ Developer: David Sanchez · Effective date: 30 November 2026</p>
   <li>the NAS's public keys (the private keys never leave the NAS);</li>
   <li>the NAS's device name, operating system and Tailscale version;</li>
   <li>the NAS's network addresses (local and public IP addresses and ports) and basic network conditions, used to set up direct connections between your devices;</li>
-  <li>the subnet routes and options you choose to advertise, and when the NAS is online.</li>
+  <li>the subnet routes you choose to advertise, and when the NAS is online.</li>
 </ul>
+<p>The Tailscale software also uploads <strong>diagnostic logs</strong> to Tailscale Inc. (<code>log.tailscale.com</code>), as it does on every device that runs Tailscale. These logs describe the software's operation and connections (for example device and connection identifiers, IP addresses and errors), not the content of your traffic. Tailscale uses them for support and troubleshooting.</p>
 <p>Tailscale also runs <strong>DERP relay servers</strong>. When two of your devices can't connect directly, their traffic passes through a relay, end-to-end encrypted with WireGuard; the relay can't read it. The traffic between your devices and the NAS is never sent to the developer.</p>
 <p>Tailscale Inc. handles this data under its own <a href="https://tailscale.com/privacy-policy">Privacy Policy</a> and <a href="https://tailscale.com/terms">Terms of Service</a>, which you accept when you create a Tailscale account. Tailscale Inc. is based in the United States and Canada and may process this data outside your country. The developer has no access to your Tailscale account or its data.</p>
 
 <h2>4. Permissions</h2>
-<p>The container uses the NAS's network (host network), the <code>/dev/net/tun</code> device and the <code>NET_ADMIN</code> and <code>NET_RAW</code> capabilities, so that Tailscale can create its network interface on the NAS. These are used only for that. The app opens no ports of its own on your local network and has no web interface.</p>
-<p>Devices in your tailnet can reach the NAS's services (for example UGOS and SMB) at its Tailscale address, and the networks you list in <em>Subnet routes</em>. You control which devices are in your tailnet, and what they can reach, in the Tailscale admin console. They still need your NAS account to sign in to UGOS.</p>
+<p>The container runs on its own Docker network and uses the <code>/dev/net/tun</code> device and the <code>NET_ADMIN</code> and <code>NET_RAW</code> capabilities, so that Tailscale can create its network interface and forward traffic. These are used only for that. The app opens no ports on your local network and has no web interface.</p>
+<p>Devices in your tailnet can reach the networks you list in <em>Subnet routes</em>, including the NAS's services (for example UGOS and SMB) at its local address, once you approve the routes. You control which devices are in your tailnet, and what they can reach, in the Tailscale admin console. They still need your NAS account to sign in to UGOS.</p>
 
 <h2>5. Sharing and selling data</h2>
 <p>The developer does not collect, share or sell any personal information.</p>

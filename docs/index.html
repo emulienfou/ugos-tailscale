@@ -58,24 +58,24 @@
 
 <div class="steps">
   <div class="card"><span class="n">1</span><h3>Get an auth key</h3><p>Create a free Tailscale account, then generate an auth key in the admin console under Settings › Keys.</p></div>
-  <div class="card"><span class="n">2</span><h3>Install in App Center</h3><p>Paste the key into the app's settings and start it. The NAS joins your tailnet in a few seconds.</p></div>
-  <div class="card"><span class="n">3</span><h3>Connect from anywhere</h3><p>With Tailscale on your phone or laptop, open the NAS at its Tailscale address, as if you were at home.</p></div>
+  <div class="card"><span class="n">2</span><h3>Install in App Center</h3><p>Paste the key and your home network into the app's settings, start it and approve the route.</p></div>
+  <div class="card"><span class="n">3</span><h3>Connect from anywhere</h3><p>With Tailscale on your phone or laptop, open the NAS at its usual local address, as if you were at home.</p></div>
 </div>
 
 <div class="grid2" id="setup">
   <div class="card">
     <h2>App settings</h2>
     <div class="setting"><span>Tailscale auth key</span><span>tskey-auth-… (required)</span></div>
-    <div class="setting"><span>Device name</span><span>ugreen-nas (optional)</span></div>
-    <div class="setting"><span>Subnet routes</span><span>192.168.1.0/24 (optional)</span></div>
-    <div class="setting"><span>Extra tailscale up options</span><span>for advanced users (optional)</span></div>
+    <div class="setting"><span>Subnet routes</span><span>192.168.1.0/24 (required)</span></div>
+    <div class="setting"><span>Name in your tailnet</span><span>ugreen-nas</span></div>
+    <div class="setting"><span>Then, in the admin console</span><span>approve the routes</span></div>
   </div>
   <div class="card">
     <h2>Reach your NAS</h2>
-    <div class="setting"><span>UGOS</span><span>https://100.x.y.z:9443</span></div>
-    <div class="setting"><span>UGREEN NAS app</span><span>100.x.y.z</span></div>
-    <div class="setting"><span>SMB file sharing</span><span>smb://100.x.y.z</span></div>
-    <div class="setting"><span>MagicDNS name</span><span>ugreen-nas</span></div>
+    <div class="setting"><span>UGOS</span><span>https://192.168.1.20:9443</span></div>
+    <div class="setting"><span>UGREEN NAS app</span><span>192.168.1.20</span></div>
+    <div class="setting"><span>SMB file sharing</span><span>smb://192.168.1.20</span></div>
+    <div class="setting"><span>Other devices at home</span><span>their local IPs</span></div>
   </div>
 </div>
 
@@ -85,9 +85,9 @@
     <ul class="feat">
       <li>The official, unmodified Tailscale container</li>
       <li>Works behind carrier-grade NAT, no port forwarding</li>
-      <li>Every NAS service on the Tailscale address</li>
-      <li>Optional subnet routes to your home network</li>
-      <li>Tailscale log uploads turned off</li>
+      <li>UGOS, SMB and every NAS service at their local address</li>
+      <li>Subnet router for your home network</li>
+      <li>Configured in App Center, nothing else to install</li>
     </ul>
   </div>
   <div class="card">
